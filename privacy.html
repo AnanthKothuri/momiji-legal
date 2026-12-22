@@ -9,53 +9,93 @@ h1{font-family:Georgia,serif;font-size:34px;margin:28px 0 4px} h2{font-family:Ge
 .muted{color:#7A6A62;font-size:14px} .box{background:#FFFDF9;border-radius:16px;padding:16px 18px;margin:18px 0}
 a{color:#9B2C22} li{margin:4px 0}
 </style></head><body><main>
-<nav><a href="index.html">🍁 Momiji support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+<nav><a href="index.html">🍁 Momiji support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="health-data.html">Health data</a></nav>
 
 <h1>Privacy Policy</h1><p class="muted">Last updated 22 December 2026</p>
-<p>Momiji is a menu scanner for travellers with dietary restrictions in Japan and Korea. This policy explains what the app sends, what we keep, and who processes it. Short version: we don’t ask for your name or email, we don’t keep your photos, and we don’t sell or share data for advertising.</p>
 
-<h2>What stays on your phone</h2>
+<p>Momiji is a menu scanner for travellers with dietary restrictions in Japan and Korea. It is made by Ananth Kothuri, an individual developer based in California, United States (“we”, “us”), who is responsible for your personal data under this policy (the “controller”). This policy explains what Momiji collects, why, who processes it, how long it is kept, and your rights.</p>
+
+<div class="box"><b>Short version.</b> We don’t ask for your name, email or phone number. Your scan history, photos and profile stay on your phone. Menu photos, your diet and allergies, and chat messages are sent to our AI provider, Anthropic, to produce results; we don’t keep them, and Anthropic deletes them within 30 days and doesn’t train on them. We keep a small usage record for each anonymous account. We don’t sell your data, share it for advertising, or track you across other apps. You can delete everything from the app.</div>
+
+<h2>1. What stays on your phone</h2>
 <ul>
-<li>Your diet profile (diet, foods you avoid, allergies, notes).</li>
-<li>Your scan history, photos and saved phrases.</li>
-<li>Your trip plans and app settings.</li>
+<li>Your diet profile: way of eating, foods you avoid, allergies and notes.</li>
+<li>Your scan history, menu photos, translations and chats.</li>
+<li>Saved phrases and characters, your trip plan, and app settings.</li>
 </ul>
-<p>Deleting the app deletes all of this.</p>
+<p>We can’t see this data. Deleting the app, or tapping <b>Delete my data</b>, removes it.</p>
 
-<h2>What is sent to our servers</h2>
+<h2>2. What we collect and process</h2>
 <ul>
-<li><b>An anonymous account ID.</b> The app signs in anonymously the first time it opens. The ID is a random number not linked to your name, email or Apple ID.</li>
-<li><b>Menu photos, with your diet profile</b>, when you scan. We pass them to our AI provider (below) to translate the menu and check each dish against your diet. We don’t store the photo after the response is returned.</li>
-<li><b>Chat messages</b> you send to the assistant, with your diet and the menu you’re asking about. Processed the same way and not stored by us.</li>
-<li><b>Itinerary text</b> you paste in, to find the places and route. Not stored by us.</li>
-<li><b>Usage records:</b> for each scan, chat or trip import, we keep the type of action, the time, whether you had a paid plan, and its processing cost. We use these to enforce free limits, prevent abuse and run the service.</li>
-<li><b>Purchases:</b> if you buy a plan, we store which plan and when it expires. Apple processes the payment. We never see your card details.</li>
+<li><b>Anonymous account ID.</b> The app creates an anonymous account the first time it opens. It is a random ID that isn’t linked to your name, email or Apple ID.</li>
+<li><b>Device and connection data.</b> Like any internet service, our servers and providers receive your IP address, device type and operating-system version, and request times when the app connects. These appear in short-lived server logs used for security and troubleshooting.</li>
+<li><b>Menu and sign photos</b> you take or choose to scan.</li>
+<li><b>Your diet and allergy information</b>, sent with each scan and chat so results can be checked against it. Allergy information may be health data in some places; see section 4.</li>
+<li><b>Chat messages</b> you send to the assistant, with the menu you’re asking about.</li>
+<li><b>Itinerary text</b> you paste in, and the place names and stops taken from it.</li>
+<li><b>Usage records:</b> for each scan, chat, trip import and map lookup we store the type of action, the time, whether you had a paid plan, the AI model used and its processing cost.</li>
+<li><b>Purchase records:</b> which plan you have, when it started and when it expires, and purchase identifiers from Apple and our payment provider. We never receive your card or bank details.</li>
+<li><b>Promo code redemptions</b>, if you redeem a code.</li>
+<li><b>Diagnostics:</b> crash reports and error details (device model, OS version, app version, what the app was doing when it failed).</li>
+<li><b>App analytics:</b> which screens and features are used (for example “scan completed” or “paywall shown”), linked to a random analytics ID, not to your identity. We don’t send photos, menu text, chat text or diet details to analytics.</li>
 </ul>
+<p>We don’t collect your name, email, phone number, contacts, precise location, or advertising identifier, and Momiji never records audio.</p>
 
-<h2>Who processes your data</h2>
+<h2>3. How we use it, and our legal bases</h2>
 <ul>
-<li><b>Anthropic</b> (Claude AI) reads menu photos, chat messages and itinerary text to produce translations and answers. Anthropic does not use this data to train its models. See <a href="https://www.anthropic.com/legal/privacy">Anthropic’s privacy policy</a>.</li>
-<li><b>Google</b> (Places and Routes APIs) receives place names and stops from your itinerary to show them on the map.</li>
-<li><b>Supabase</b> hosts our servers and database.</li>
-<li><b>Apple</b> handles purchases, and the text-to-speech that reads phrases aloud runs on your device.</li>
+<li><b>To provide Momiji</b> (translate menus, check dishes, answer chats, plan trips, apply free limits and paid plans, restore purchases): necessary to perform our agreement with you.</li>
+<li><b>To process your allergy and diet information:</b> your explicit consent, which you give in the app before your first scan (see section 4).</li>
+<li><b>To keep Momiji secure and prevent abuse</b> (quotas, fraud and attack prevention, server logs): our legitimate interest in protecting the service.</li>
+<li><b>To fix crashes and improve Momiji</b> (diagnostics and anonymous analytics): our legitimate interest in a reliable, useful app. You can object at any time by emailing us.</li>
+<li><b>To meet legal obligations</b>, such as tax records for purchases, and to respond to lawful requests.</li>
 </ul>
-<p>We don’t use advertising, tracking, or data brokers, and we don’t sell your data.</p>
+<p>We don’t use your data for advertising, we don’t sell it, we don’t “share” it for cross-context behavioural advertising, and we don’t make decisions about you that have legal or similarly significant effects based only on automated processing.</p>
 
-<h2>Camera and photos</h2>
-<p>Momiji uses the camera and photo library only when you take or choose a picture to scan. It never records audio.</p>
+<h2>4. Allergy and diet information (health data)</h2>
+<p>Information about your food allergies and dietary needs can reveal health information. We collect and use it <b>only to check dishes against your needs and answer your questions</b>, and only after you agree in the app. It is stored on your phone, sent to our AI provider with each scan or chat, and not kept on our servers or used for anything else. You can withdraw consent at any time by removing allergies from your profile or tapping Delete my data; Momiji then can’t flag allergens for you. Residents of Washington State and Nevada can read our <a href="health-data.html">Consumer Health Data Privacy Policy</a>.</p>
 
-<h2>How long we keep data</h2>
-<p>Usage and purchase records are kept while your anonymous account exists, and for up to 24 months after your last use. They are then deleted.</p>
+<h2>5. Who processes your data</h2>
+<p>We share data only with these service providers, who process it for us under contracts that limit how they may use it:</p>
+<ul>
+<li><b>Anthropic, PBC</b> (USA) — Claude AI. Receives photos, diet and allergy information, chat messages and itinerary text to produce results. Under Anthropic’s commercial terms it does not train its models on this data, and it automatically deletes it within 30 days, except where it must keep it longer to enforce its usage policies (up to 2 years for flagged content) or to comply with law. <a href="https://www.anthropic.com/legal/privacy">Anthropic’s privacy policy</a>.</li>
+<li><b>Supabase, Inc.</b> — hosts our servers and database. The database is located in Seoul, South Korea; server functions may run in the region nearest to you. <a href="https://supabase.com/privacy">Supabase’s privacy policy</a>.</li>
+<li><b>Google LLC</b> (USA) — Places and Routes APIs. Receives place names, approximate stop locations and travel times from your itinerary to show them on the map. <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</li>
+<li><b>Apple Inc.</b> — processes purchases and provides the map shown in the app (Apple Maps receives the map area you view). Text-to-speech runs on your device.</li>
+<li><b>RevenueCat, Inc.</b> (USA) — manages in-app purchases. Receives your anonymous account ID and purchase information from Apple. <a href="https://www.revenuecat.com/privacy">RevenueCat’s privacy policy</a>.</li>
+<li><b>Functional Software, Inc. (Sentry)</b> (USA) — crash reporting. Receives diagnostics. <a href="https://sentry.io/privacy/">Sentry’s privacy policy</a>.</li>
+<li><b>PostHog, Inc.</b> (USA/EU) — product analytics. Receives app usage events and a random analytics ID. <a href="https://posthog.com/privacy">PostHog’s privacy policy</a>.</li>
+</ul>
+<p>We may also disclose data if required by law or to protect someone’s safety, and to a successor if Momiji is sold or transferred, in which case this policy will continue to apply to your data.</p>
 
-<h2>Your choices</h2>
-<p>To delete everything: in the app, open the Diet tab and tap <strong>Delete my data</strong>. This erases your anonymous account and its usage, purchase and promo records from our servers right away, and clears the data on your phone. Purchases you made through Apple stay linked to your Apple ID and can be restored. You can also email us and we’ll delete your records within 30 days.</p>
+<h2>6. International transfers</h2>
+<p>Our providers process data in the United States, South Korea and other countries, which may have different data-protection laws from yours. Where the law requires, transfers are protected by safeguards such as the European Commission’s Standard Contractual Clauses in our providers’ data processing agreements.</p>
 
-<h2>Children</h2>
-<p>Momiji is not directed at children under 13, and we don’t knowingly collect their data.</p>
+<h2>7. How long we keep data</h2>
+<ul>
+<li>Photos, chat messages and itinerary text: not stored on our servers after the response is returned. Our AI provider deletes them within 30 days (see section 5).</li>
+<li>Server logs: kept for a short period, generally no more than 30 days.</li>
+<li>Usage, purchase and promo records: kept while your anonymous account exists, and deleted no later than 24 months after your last use, unless we must keep purchase records longer for tax or legal reasons.</li>
+<li>Crash reports and analytics events: kept for up to 12 months.</li>
+<li>Data on your phone: until you delete it or the app.</li>
+</ul>
 
-<h2>Changes</h2>
-<p>If we change this policy, we’ll update the date above. Significant changes will be announced in the app.</p>
+<h2>8. Your rights and choices</h2>
+<p><b>Delete everything:</b> in the app, open the Diet tab and tap <b>Delete my data</b>. This immediately deletes your anonymous account and its usage, purchase and promo records from our servers, and clears the data on your phone. Purchases made through Apple stay linked to your Apple ID and can be restored.</p>
+<p>Depending on where you live (including the EU, UK, California and other US states, Japan and Korea), you may also have the right to: know what personal data we hold and get a copy; correct it; delete it; restrict or object to how we use it; withdraw consent at any time (without affecting earlier processing); and not be discriminated against for using these rights. To use them, email <a href="mailto:momiji.app.support@gmail.com">momiji.app.support@gmail.com</a>. Because accounts are anonymous, we may ask you to help us identify your account (for example, from a purchase receipt). We will respond within 30 days, or sooner if the law requires. You may use an authorised agent where the law allows. If we deny your request you may appeal by replying to our answer. You also have the right to complain to your local data-protection authority.</p>
+<p>Because we don’t sell or share personal data for advertising, there is nothing to opt out of; we treat Global Privacy Control and Do Not Track signals as a request not to do so.</p>
 
-<h2>Contact</h2>
-<p><a href="mailto:momiji.app.support@gmail.com">momiji.app.support@gmail.com</a></p>
+<h2>9. Camera and photos</h2>
+<p>Momiji uses the camera and photo library only when you take or choose a picture to scan. You can change these permissions in your device settings at any time.</p>
+
+<h2>10. Security</h2>
+<p>Data is encrypted in transit (HTTPS), access to our database is restricted, and secret keys stay on our servers rather than in the app. No system is perfectly secure, but we will tell you and the relevant authorities about a breach affecting your data as the law requires.</p>
+
+<h2>11. Children</h2>
+<p>Momiji is not directed at children under 13 (or the minimum age in your country, such as 16 in some EU countries or 14 in Korea), and we don’t knowingly collect their data. If you believe a child has used Momiji, email us and we will delete the data.</p>
+
+<h2>12. Changes</h2>
+<p>If we change this policy we will update the date above. If a change is significant, we will tell you in the app before it takes effect and, where the law requires, ask for your consent again.</p>
+
+<h2>13. Contact</h2>
+<p>Ananth Kothuri · <a href="mailto:momiji.app.support@gmail.com">momiji.app.support@gmail.com</a></p>
 </main></body></html>
